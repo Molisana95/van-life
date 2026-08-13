@@ -11,12 +11,12 @@ import {
 } from "firebase/firestore/lite"
 
 const firebaseConfig = {
-    apiKey: "AIzaSyD_k3v3HK3tKEqhlqFHPkwogW7PqEqhGhk",
-    authDomain: "vanlife-a1af5.firebaseapp.com",
-    projectId: "vanlife-a1af5",
-    storageBucket: "vanlife-a1af5.appspot.com",
-    messagingSenderId: "803007000356",
-    appId: "1:803007000356:web:446cd3a1ca406839258db1"
+  apiKey: "AIzaSyDQ6V0BN_n56y0vIfgS27ur3b5ignIHvU4",
+  authDomain: "vanlife-c4b75.firebaseapp.com",
+  projectId: "vanlife-c4b75",
+  storageBucket: "vanlife-c4b75.firebasestorage.app",
+  messagingSenderId: "662112759236",
+  appId: "1:662112759236:web:6d2357a091539b38914891"
 };
 
 const app = initializeApp(firebaseConfig)
